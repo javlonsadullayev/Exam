@@ -1,0 +1,61 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+    background-color: #f4f4f4;
+}
+
+button {
+    padding: 10px 15px;
+    margin: 5px;
+    border: none;
+    border-radius: 5px;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.completed-button {
+    background-color: #28a745; 
+}
+
+.not-completed-button {
+    background-color: #dc3545; 
+}
+
+.all-button {
+    background-color: #007bff; 
+}
+
+.completed-button:hover {
+    background-color: #218838; 
+}
+
+.not-completed-button:hover {
+    background-color: #c82333; 
+}
+
+.all-button:hover {
+    background-color: #0056b3; 
+}
+
+
+.js-user-list {
+    list-style-type: none;
+    padding: 0;
+}
+
+.js-user-list li {
+    background-color: white;
+    margin: 10px 0;
+    padding: 15px;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.js-user-list h3 {
+    margin: 0;
+    font-size: 18px;
+    color: #333;
+}
