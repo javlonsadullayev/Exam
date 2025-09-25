@@ -17,27 +17,27 @@ button {
 }
 
 .completed-button {
-    background-color: #28a745; 
+    background-color: #28a745;
 }
 
 .not-completed-button {
-    background-color: #dc3545; 
+    background-color: #dc3545;
 }
 
 .all-button {
-    background-color: #007bff; 
+    background-color: #007bff;
 }
 
 .completed-button:hover {
-    background-color: #218838; 
+    background-color: #218838;
 }
 
 .not-completed-button:hover {
-    background-color: #c82333; 
+    background-color: #c82333;
 }
 
 .all-button:hover {
-    background-color: #0056b3; 
+    background-color: #0056b3;
 }
 
 

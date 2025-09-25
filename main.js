@@ -7,7 +7,6 @@ function handleRenderUsers(arr) {
         const newLi = document.createElement("li");
         const newTitleHeading = document.createElement('h3');
         newTitleHeading.textContent = user.title;
-
         newLi.append(newTitleHeading);
         elUserList.append(newLi);
     }
